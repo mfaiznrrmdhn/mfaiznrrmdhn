@@ -167,7 +167,7 @@ Whether it's a school admissions portal with online payments, an Android parking
 ## 📊 GitHub Stats
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=mfaiznrrmdhn&show_icons=true&count_private=true&include_all_commits=true&hide_border=true&bg_color=0D1117&title_color=F97316&icon_color=F43F5E&text_color=C9D1D9&ring_color=F97316" alt="GitHub stats" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=mfaiznrrmdhn&show_icons=true&count_private=true&hide_border=true&bg_color=0D1117&title_color=F97316&icon_color=F43F5E&text_color=C9D1D9&ring_color=F97316" alt="GitHub stats" />
   <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mfaiznrrmdhn&layout=compact&langs_count=8&hide_border=true&bg_color=0D1117&title_color=F97316&text_color=C9D1D9" alt="Top languages" />
 </p>
 
