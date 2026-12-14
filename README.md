@@ -175,10 +175,6 @@ Whether it's a school admissions portal with online payments, an Android parking
   <img src="https://streak-stats.demolab.com?user=mfaiznrrmdhn&hide_border=true&background=0D1117&ring=F97316&fire=F43F5E&currStreakNum=FFFFFF&currStreakLabel=F97316&sideNums=FFFFFF&sideLabels=C9D1D9&dates=8B949E&stroke=30363D" alt="GitHub streak" />
 </p>
 
-<p align="center">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=mfaiznrrmdhn&bg_color=0D1117&color=C9D1D9&line=F97316&point=F43F5E&area=true&area_color=F97316&title_color=F97316&hide_border=true&custom_title=Contribution%20Activity" alt="Contribution activity graph" />
-</p>
-
 ---
 
 <p align="center">
