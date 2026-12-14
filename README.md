@@ -175,10 +175,14 @@ Whether it's a school admissions portal with online payments, an Android parking
   <img src="https://streak-stats.demolab.com?user=mfaiznrrmdhn&hide_border=true&background=0D1117&ring=F97316&fire=F43F5E&currStreakNum=FFFFFF&currStreakLabel=F97316&sideNums=FFFFFF&sideLabels=C9D1D9&dates=8B949E&stroke=30363D" alt="GitHub streak" />
 </p>
 
-### 📅 Contribution Activity
+### 🐍 Contribution Activity
 
 <p align="center">
-  <img src="https://ghchart.rshah.org/F97316/mfaiznrrmdhn" alt="Contribution activity graph" width="100%" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mfaiznrrmdhn/mfaiznrrmdhn/output/contribution-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/mfaiznrrmdhn/mfaiznrrmdhn/output/contribution-snake.svg" />
+    <img src="https://raw.githubusercontent.com/mfaiznrrmdhn/mfaiznrrmdhn/output/contribution-snake-dark.svg" alt="Snake eating my contribution graph" width="100%" />
+  </picture>
 </p>
 
 ---
